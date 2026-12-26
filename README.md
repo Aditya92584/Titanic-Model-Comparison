@@ -3,7 +3,7 @@
 ## Project Overview
 This project predicts passenger survival on the Titanic dataset using multiple machine learning algorithms. 
 
-## Algorithms Used
+## Algorithms Used 
 - K-Nearest Neighbors (KNN)
 - Support Vector Machine (SVM)
 - Decision Tree
