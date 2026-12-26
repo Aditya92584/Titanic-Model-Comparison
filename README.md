@@ -17,7 +17,7 @@ Titanic dataset from Seaborn.
 2. Handling Missing Values
 3. Encoding Categorical Features
 4. Feature Scaling
-5. Model Training
+5. Model Training 
 6. Model Evaluation
 7. Model Comparison
 
