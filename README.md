@@ -1,7 +1,7 @@
 # Titanic Survival Prediction and Model Comparison
 
 ## Project Overview
-This project predicts passenger survival on the Titanic dataset using multiple machine learning algorithms.
+This project predicts passenger survival on the Titanic dataset using multiple machine learning algorithms. 
 
 ## Algorithms Used
 - K-Nearest Neighbors (KNN)
